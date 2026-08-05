@@ -1,4 +1,5 @@
 # New Project 
 
-This project was created from local system
-created by harry
+This is SimonSays game created from scratch by Hardik tyagi.
+Its a very addicting game. You can play to boost your memory.
+Try it out!
